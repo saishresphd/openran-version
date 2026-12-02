@@ -1,0 +1,5 @@
+tag,desc,stack,N1,N2,sel,oracle,dP,dP_nomode,eco,sla_un,sla_sel,g_dP
+I,"Idle target, saturated source",srsRAN v25.10,50,0,BPEALB-17,BPEALB-18,42.21723188194039,56.963250000000016,True,0.0,94.0,4.054999999999978
+II,"Warm target, moderate imbalance",srsRAN v25.10,40,10,BPEALB-7,BPEALB-8,-5.1951014513929294,9.550916666666694,True,26.0,98.0,4.85566666666665
+IIIa,"Nominal load, CPU saving mode",srsRAN v25.10,20,0,A0,A0,-11.048933341536184,-0.0,True,100.0,100.0,2.302000000000021
+IIIb,"Low load, warm target: consolidate",srsRAN v25.10,15,10,Consolidate,Consolidate,-81.69111402996093,-77.16133333333333,True,100.0,100.0,-1.9979999999999905
